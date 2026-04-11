@@ -1,10 +1,7 @@
-function login(user) {
-    if (user.role === "student") {
-        return "Welcome Student";
-    }
-    if (user.role === "admin") {
-        return "Welcome Admin";
-    }
-    return "Access Denied";
-}
+const login = (user) => {
+    if (user.role === "student") return "Student Dashboard";
+    if (user.role === "admin") return "Admin Dashboard";
+    return "Unauthorized";
+};
+
 module.exports = login;
